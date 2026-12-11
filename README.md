@@ -49,8 +49,7 @@ Rows loaded: **99,441 orders (96,478 delivered) across 7 related tables**, 547,6
 3. **Prioritise the top categories** for promotions and stock, and review the long tail for pruning.
 
 ## Charts
-![Monthly revenue](images/monthly_revenue.png)
-![Review vs delivery](images/review_vs_delivery.png)
+
 
 ## How to run
 ```bash
